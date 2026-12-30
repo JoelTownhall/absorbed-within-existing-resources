@@ -1,0 +1,73 @@
+card_id,agency,agency_code,family,title,difficulty,n_value,p_value,pillar,secondary_pillar,legislation,tax,synergy,contradicts,special_rule,quote,attribution
+MIL-01,Military,MIL,Defence,Continuous Naval Shipbuilding Uplift,11,4,5,Safer,Richer +1,N,N,IND-01,,Any Fiscal Repair crisis: cost band +1,The first hull will be in the water by a date we will announce closer to the time.,"Minister for Defence, doorstop"
+MIL-02,Military,MIL,Defence,Sovereign Guided Weapons Enterprise,10,3,3,Safer,Richer +1,N,N,IND-02|via Industry,,,We are not dependent on anyone. We are partnered with everyone.,"Deputy Secretary, Capability"
+MIL-03,Military,MIL,Defence,Barracks and Married Quarters Renewal,6,1,2,Safer,,N,N,,,,It is a roof. We are funding a roof. I don't know what else to tell the committee.,"First Assistant Secretary, Estimates"
+MIL-04,Military,MIL,Defence,Workforce Retention and Recruitment Bonus,7,2,1,Safer,,N,N,EDU-02,,,"Separation rates have improved, if you exclude the people who separated.",ADF workforce briefing
+MIL-05,Military,MIL,Defence,Strategic Fuel Reserve,9,3,1,Safer,,N,N,*AGR;CLI-04,CLI-01,,"Ninety days of supply, assuming nothing happens for ninety days.",National Resilience Taskforce
+MIL-06,Military,MIL,Defence,Regional Base Redevelopment (Three Sites),5,-1,4,Safer,,N,N,COM-06;AGR-05;COM-01;SPO-01,AGR-04,,The site selection was rigorous. The rigour was applied afterwards.,"ANAO, para 4.17"
+HOM-01,Home Affairs,HOM,Defence,Critical Infrastructure Powers Bill,9,3,2,Safer,Prouder -1,Y,N,COM-04,COM-03;IND-06,,"The powers are extraordinary, which is why they are permanent.",Second reading speech
+HOM-02,Home Affairs,HOM,Defence,Migration Program Recalibration,8,2,3,Safer,Richer -1,Y,N,,IND-03,,"We are increasing the intake and reducing the intake, in different columns.",Portfolio Budget Statements
+HOM-03,Home Affairs,HOM,Defence,Border Technology Modernisation,7,2,2,Safer,,N,N,INT-02;AGR-01;FOR-06,,,The gates work. The software behind the gates is a matter for the vendor.,Departmental briefing
+HOM-04,Home Affairs,HOM,Defence,National Citizenship Ceremony Standards,4,0,3,Prouder,,N,N,SPO-02;EDU-06,,,There is a dress code now. That is the reform.,Assistant Minister
+HOM-05,Home Affairs,HOM,Defence,Whole-of-Government Cyber Security Uplift,8,4,1,Safer,,N,N,COM-04,,,Every agency has agreed to comply by 2030. Compliance is not being measured.,Cyber Coordinator
+HOM-06,Home Affairs,HOM,Defence,Detention Network Efficiencies,6,-1,2,Safer,Fairer -2,N,N,,*WEL;WEL-01;FOR-02,,The savings are real. The costs moved somewhere we do not report.,Senior government source
+INT-01,Intelligence,INT,Defence,Assessment Capability Expansion,8,3,0,Safer,,N,N,FOR-01,,,We assessed that this would be well received. We were wrong about that too.,Office of National Assessments
+INT-02,Intelligence,INT,Defence,Technical Collection Program (Classified),10,4,0,Safer,,N,N,HOM-03,,,The Committee has been briefed. The Committee cannot recall being briefed.,PJCIS Hansard
+INT-03,Intelligence,INT,Defence,Security Vetting Backlog Taskforce,5,1,1,Safer,,N,N,,,,The average wait is eleven months. The average officer waits longer than the average.,Vetting Agency
+INT-04,Intelligence,INT,Defence,Open Source Analysis Centre,6,2,1,Safer,,N,N,*FOR;*COM,,,"It reads the newspaper, but with a clearance.",Deputy Director-General
+INT-05,Intelligence,INT,Defence,Insider Threat and Records Reform,9,2,0,Safer,,Y,N,,COM-02,,The cabinet files were found in a cabinet. That is the entire finding.,Independent review
+INT-06,Intelligence,INT,Defence,Accommodation Consolidation Project,4,0,1,Safer,,N,N,,,,We cannot say where. We can say it is over budget.,"Estimates, taken on notice"
+IND-01,Industry & Trade,IND,Industry,National Reconstruction Investment Vehicle,10,4,4,Richer,,N,N,MIL-01;CLI-03;CLI-01,,,It is not picking winners. It is identifying them in advance and funding them.,Minister for Industry
+IND-02,Industry & Trade,IND,Industry,Critical Minerals Processing Incentive,9,4,3,Richer,Safer +1,N,Y,MIL-02;CLI-06,AGR-03,,The refinery will be built. The offtake agreement is commercial-in-confidence and also hypothetical.,Investment prospectus
+IND-03,Industry & Trade,IND,Industry,Skilled Visa Expansion,7,3,1,Richer,Fairer +1,Y,N,EDU-02,HOM-02;EDU-03,,We need the workers. We also promised fewer workers. Both remain government policy.,Departmental talking points
+IND-04,Industry & Trade,IND,Industry,Small Business Instant Write-Off Extension,6,1,3,Richer,,N,Y,,,,It has been extended annually since 2015. It remains a temporary measure.,Budget Paper No. 2
+IND-05,Industry & Trade,IND,Industry,Advanced Manufacturing Precinct (Regional),5,1,3,Richer,,N,N,COM-01,,,Six hundred jobs. The modelling assumed the jobs.,"Consultant's report, p.94"
+IND-06,Industry & Trade,IND,Industry,Regulatory Simplification Review,4,2,0,Richer,Fairer -1,N,N,,HOM-01;HEA-01;HEA-04;HEA-06,,We removed forty regulations and added the framework that replaces them.,Deregulation Taskforce
+CLI-01,Climate & Energy,CLI,Industry,Emissions Reduction Target Legislation,11,5,3,Richer,Safer +1,Y,N,IND-01,CLI-04;MIL-05,,The target is legislated. The pathway is a matter for the next Parliament.,Second reading speech
+CLI-02,Climate & Energy,CLI,Industry,Household Electrification Rebate,7,3,4,Richer,Fairer +1,N,N,WEL-04,,,"Uptake exceeded forecasts, which is why it closed in March.","Program guidelines, v6"
+CLI-03,Climate & Energy,CLI,Industry,Transmission Acceleration Package,9,4,1,Richer,,N,N,IND-01,AGR-05,,The line will cross the property. Consultation has commenced and concluded.,Community information session
+CLI-04,Climate & Energy,CLI,Industry,Gas Supply Guarantee Mechanism,8,-1,3,Richer,Safer +1,N,N,MIL-05,CLI-01,,It is a transition fuel. The transition has been extended.,Energy Security Board
+CLI-05,Climate & Energy,CLI,Industry,Carbon Market Integrity Reform,9,3,0,Richer,,Y,N,,,,The credits were real. The abatement was aspirational.,"Independent review, Chapter 6"
+CLI-06,Climate & Energy,CLI,Industry,Green Hydrogen Production Credit,10,3,4,Richer,,N,Y,IND-02,,,Every state has a hydrogen strategy. There is no hydrogen.,Productivity briefing
+AGR-01,Ag & Resources,AGR,Industry,Biosecurity Frontline Expansion,7,3,2,Safer,Richer +1,N,N,HOM-03,,,One incursion would cost more than this program. We have costed neither.,Chief Veterinary Officer
+AGR-02,Ag & Resources,AGR,Industry,Drought Resilience and Recovery Fund,6,2,3,Richer,Fairer +1,N,N,,AGR-06;SPO-03,,The fund is drought-proof. The farms are not.,Regional roundtable
+AGR-03,Ag & Resources,AGR,Industry,Resources Royalty and Rent Review,10,4,-1,Richer,Fairer +1,Y,Y,,IND-02,,The industry has warned of sovereign risk. The industry warns of this on Tuesdays.,Treasury note to file
+AGR-04,Ag & Resources,AGR,Industry,Basin Water Buyback Program,9,3,1,Richer,Fairer +1,N,N,,AGR-05;MIL-06,,We bought the water. The water was not there. We are recovering the paperwork.,ANAO performance audit
+AGR-05,Ag & Resources,AGR,Industry,Regional Irrigation Infrastructure Upgrade,5,0,3,Richer,,N,N,MIL-06,AGR-04;CLI-03,,"Efficiency gains will return water to the river, net of the water used more efficiently.",Program design document
+AGR-06,Ag & Resources,AGR,Industry,Live Export Transition Package,8,2,0,Fairer,Richer -1,Y,N,,AGR-02;FOR-04,,The transition is voluntary and the deadline is legislated.,Ministerial statement
+WEL-01,Welfare,WEL,Social,Base Rate Increase (All Working Age Payments),10,5,3,Fairer,,N,N,HEA-01;HEA-04,HOM-06;WEL-02,,"The increase is modest, targeted, and below every threshold it was measured against.",Budget lock-up briefing
+WEL-02,Welfare,WEL,Social,Automated Income Compliance Program,5,-4,3,Fairer,Richer +2,N,N,,WEL-01,,The algorithm was assured. Nobody has located the assurance.,"Royal Commission, Volume 3"
+WEL-03,Welfare,WEL,Social,Childcare Subsidy Expansion,8,4,4,Fairer,Richer +1,Y,N,EDU-05,,,"Fees rose to meet the subsidy. This was not anticipated, again.",Post-implementation review
+WEL-04,Welfare,WEL,Social,Housing Support Supplement,8,3,3,Fairer,,N,N,CLI-02,,,It is indexed. It is indexed to something that has not moved.,Departmental estimate
+WEL-05,Welfare,WEL,Social,Employment Services Recontracting,6,1,1,Fairer,,N,N,,,,The providers are paid on outcomes. The outcome is a phone call.,Senate Committee report
+WEL-06,Welfare,WEL,Social,Payments System Core Replacement,9,2,0,Fairer,Richer +1,N,N,COM-04,,,Tranche four will deliver the benefits identified in tranche one.,"Gateway review, Amber"
+EDU-01,Education,EDU,Social,Needs-Based Schools Funding Agreement,10,5,3,Fairer,Richer +1,N,N,HEA-06,,,"Full funding will be reached in 2034, under an agreement expiring in 2029.",National Cabinet communique
+EDU-02,Education,EDU,Social,Fee-Free TAFE Extension,7,3,4,Fairer,Richer +2,N,N,IND-03;MIL-04;EDU-04,,,Enrolments are up. Completions are a longer conversation.,Skills Ministers meeting
+EDU-03,Education,EDU,Social,University Funding and Places Reform,10,4,0,Fairer,Richer +1,Y,N,,IND-03,,The sector welcomes the certainty and rejects the settings.,Peak body statement
+EDU-04,Education,EDU,Social,National Teacher Workforce Strategy,6,2,2,Fairer,,N,N,EDU-02,,,We will attract teachers by reducing the paperwork we are adding.,"Strategy, Action 14"
+EDU-05,Education,EDU,Social,Early Years Learning Uplift,8,4,2,Fairer,,N,N,WEL-03,,,The evidence base is overwhelming and has been for thirty years.,Productivity Commission
+EDU-06,Education,EDU,Social,School Chaplaincy and Wellbeing Renewal,4,0,3,Prouder,Fairer -1,N,N,HOM-04,,,"It is now secular, except in the schools where it is not.",Program guidelines
+HEA-01,Health,HEA,Social,Bulk Billing Incentive Increase,8,4,5,Fairer,,N,N,WEL-01,IND-06,,Bulk billing rates have stabilised at the level we described as a crisis.,Ministerial press conference
+HEA-02,Health,HEA,Social,New PBS Listings Package,7,3,4,Fairer,,N,N,,,,The drug is listed. The pharmacy agreement is a separate negotiation and always will be.,PBAC outcome
+HEA-03,Health,HEA,Social,Urgent Care Clinics (Additional 50),6,2,4,Fairer,,N,N,HEA-06,,,"It takes pressure off emergency departments, which have not noticed.",State health department
+HEA-04,Health,HEA,Social,Aged Care Wage and Staffing Rise,10,5,2,Fairer,,Y,N,WEL-01,IND-06,,The care minutes are mandated. The carers are not available.,Royal Commission implementation report
+HEA-05,Health,HEA,Social,National Preventive Health Strategy,5,3,0,Fairer,Richer +1,N,N,SPO-05,,,"Prevention saves four dollars for every dollar spent, over a horizon exceeding the forward estimates.",Chief Medical Officer
+HEA-06,Health,HEA,Social,Hospital Funding Agreement Variation,9,3,1,Fairer,,N,N,EDU-01;HEA-03,IND-06,,The states have agreed to the growth cap and reserved their position on the growth cap.,National Cabinet
+COM-01,Communications,COM,Culture,Regional Connectivity Round,5,2,4,Prouder,Richer +2,N,N,IND-05;MIL-06;SPO-03;SPO-04,,,Every announcement is a new round. Every round is the same tower.,Regional press release
+COM-02,Communications,COM,Culture,Public Broadcaster Funding Restoration,7,2,2,Prouder,,N,N,SPO-02;COM-05;SPO-06,INT-05;COM-04,,Funding is restored to the level before the cut we are not acknowledging.,Portfolio Budget Statements
+COM-03,Communications,COM,Culture,Online Safety Reform,8,3,3,Safer,Prouder +1,Y,N,,HOM-01,,"The platforms have agreed to a voluntary code, which we will legislate.",Explanatory memorandum
+COM-04,Communications,COM,Culture,Digital ID Rollout,9,3,0,Richer,Prouder -1,Y,N,WEL-06;HOM-05;HOM-01,COM-02,,It is entirely voluntary and required for seventeen services.,Digital Transformation Agency
+COM-05,Communications,COM,Culture,News Bargaining Incentive,9,2,2,Prouder,,N,Y,COM-02,,,The platform has left the negotiation. The incentive remains available to it.,Treasury designation notice
+COM-06,Communications,COM,Culture,Mobile Blackspot Program (Round 12),4,1,4,Prouder,Safer +1,N,N,MIL-06,,,The blackspot list is unchanged since Round 3. We have funded the towers around it.,ANAO
+SPO-01,Sport & Arts,SPO,Culture,Community Sport Infrastructure Grants,4,0,5,Prouder,,N,N,MIL-06,,,The colour-coded spreadsheet was a working document and has been deleted.,Ministerial office statement
+SPO-02,Sport & Arts,SPO,Culture,National Cultural Policy,6,3,3,Prouder,,N,N,COM-02;HOM-04;FOR-05,,,Five pillars. One of them is funding. It is the fifth.,Policy launch
+SPO-03,Sport & Arts,SPO,Culture,Major International Event Hosting Bid,8,1,5,Prouder,Richer +1,N,N,COM-01,AGR-02,,"The benefit-cost ratio is 1.1, using the legacy benefits we have assumed.","Business case, Executive Summary"
+SPO-04,Sport & Arts,SPO,Culture,Regional Arts Touring Fund,4,2,2,Prouder,Fairer +1,N,N,COM-01,SPO-05,,The truck reached forty towns. Two of them had a venue.,Acquittal report
+SPO-05,Sport & Arts,SPO,Culture,Elite Athlete Pathways and High Performance,5,1,3,Prouder,,N,N,HEA-05,SPO-04,,Medals are a lagging indicator of funding decisions made by people who have left.,High Performance review
+SPO-06,Sport & Arts,SPO,Culture,National Collecting Institutions Rescue,6,3,1,Prouder,,N,N,COM-02,,,The roof of the national collection is leaking onto the national collection.,"Estimates, question on notice"
+FOR-01,Foreign Affairs,FOR,Culture,Pacific Step-Up Expansion,8,4,2,Prouder,Safer +2,N,N,INT-01;*MIL,,,"We are the partner of choice, subject to the partner's choice.",Ministerial visit readout
+FOR-02,Foreign Affairs,FOR,Culture,Development Assistance Restoration,9,4,0,Prouder,Fairer +1,N,N,*HEA;*EDU,HOM-06,,"Aid is at a historic low, which each government has described as a rebuild.",OECD DAC review
+FOR-03,Foreign Affairs,FOR,Culture,Overseas Post Network Expansion,6,2,1,Prouder,Richer +1,N,N,*IND,,,The post will open in 2027. The building was leased in 2019.,Estimates
+FOR-04,Foreign Affairs,FOR,Culture,Trade Agreement Implementation,7,3,2,Richer,Prouder +1,Y,N,*IND;*AGR,AGR-06,,The gains accrue over twenty years to sectors that did not make a submission.,Regulation impact statement
+FOR-05,Foreign Affairs,FOR,Culture,Cultural Diplomacy and Soft Power Program,5,1,2,Prouder,,N,N,SPO-02,,,"Soft power is difficult to measure, so we have not.",Program evaluation
+FOR-06,Foreign Affairs,FOR,Culture,Consular Crisis Response Capability,5,2,2,Prouder,Safer +1,N,N,HOM-03,,,The registration system worked. Nobody had registered.,After-action review

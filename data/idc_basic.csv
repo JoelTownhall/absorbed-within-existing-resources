@@ -1,0 +1,73 @@
+card_id,agency,agency_code,family,response,modifier,effect,card_text
+MIL-IDC1,Military,MIL,Defence,Note,0,No effect. The proposal proceeds unchanged. You may not be blamed for it later.,Defence notes the proposal and notes its own capability gap.
+MIL-IDC2,Military,MIL,Defence,Note,0,No effect. Draw no attention. Your own submission is next.,Defence has no comment that can be made at this classification.
+MIL-IDC3,Military,MIL,Defence,Support,1,+1 to the sponsor's roll. You are co-owned: share any Scandal that hits this measure.,Defence supports. There is a maritime dimension to this we would like recognised.
+MIL-IDC4,Military,MIL,Defence,Do not support,-2,"-2 to the sponsor's roll. Measure must be listed for discussion, not agreed out of session.",Defence does not support. The workforce implications have not been considered.
+MIL-IDC5,Military,MIL,Defence,Further work required,0,Delay one turn. The stack stays intact but loses any timeliness bonus.,Defence requests further work on the sovereign industrial capability priorities.
+MIL-IDC6,Military,MIL,Defence,Support subject to,1,"+1, but you name one condition: an offset restored, a co-badge, or half the P.",Defence supports subject to the measure being co-badged with the Minister for Defence Industry.
+HOM-IDC1,Home Affairs,HOM,Defence,Note,0,No effect. The proposal proceeds unchanged. You may not be blamed for it later.,Home Affairs notes the proposal and reserves its position.
+HOM-IDC2,Home Affairs,HOM,Defence,Note,0,No effect. Draw no attention. Your own submission is next.,"Home Affairs notes the proposal, without prejudice to its own bill."
+HOM-IDC3,Home Affairs,HOM,Defence,Support,1,+1 to the sponsor's roll. You are co-owned: share any Scandal that hits this measure.,Home Affairs supports and would like a lead role in delivery.
+HOM-IDC4,Home Affairs,HOM,Defence,Do not support,-2,"-2 to the sponsor's roll. Measure must be listed for discussion, not agreed out of session.",Home Affairs does not support. There are unquantified security implications.
+HOM-IDC5,Home Affairs,HOM,Defence,Further work required,0,Delay one turn. The stack stays intact but loses any timeliness bonus.,Home Affairs requests further work on the enforcement architecture.
+HOM-IDC6,Home Affairs,HOM,Defence,Support subject to,1,"+1, but you name one condition: an offset restored, a co-badge, or half the P.",Home Affairs supports subject to an information-sharing arrangement being included.
+INT-IDC1,Intelligence,INT,Defence,Note,0,No effect. The proposal proceeds unchanged. You may not be blamed for it later.,The Agency notes the proposal.
+INT-IDC2,Intelligence,INT,Defence,Note,0,No effect. Draw no attention. Your own submission is next.,The Agency has no view it is able to record.
+INT-IDC3,Intelligence,INT,Defence,Support,1,+1 to the sponsor's roll. You are co-owned: share any Scandal that hits this measure.,"The Agency supports, and asks that this support not be recorded."
+INT-IDC4,Intelligence,INT,Defence,Do not support,-2,"-2 to the sponsor's roll. Measure must be listed for discussion, not agreed out of session.",The Agency does not support. Reasons have been provided separately.
+INT-IDC5,Intelligence,INT,Defence,Further work required,0,Delay one turn. The stack stays intact but loses any timeliness bonus.,The Agency requests further work following a briefing it will not confirm occurred.
+INT-IDC6,Intelligence,INT,Defence,Support subject to,1,"+1, but you name one condition: an offset restored, a co-badge, or half the P.",The Agency supports subject to a carve-out that cannot be described here.
+IND-IDC1,Industry & Trade,IND,Industry,Note,0,No effect. The proposal proceeds unchanged. You may not be blamed for it later.,Industry notes the proposal and its impact on business confidence.
+IND-IDC2,Industry & Trade,IND,Industry,Note,0,No effect. Draw no attention. Your own submission is next.,Industry notes the proposal and has consulted a peak body.
+IND-IDC3,Industry & Trade,IND,Industry,Support,1,+1 to the sponsor's roll. You are co-owned: share any Scandal that hits this measure.,Industry supports. This aligns with the National Reconstruction priorities.
+IND-IDC4,Industry & Trade,IND,Industry,Do not support,-2,"-2 to the sponsor's roll. Measure must be listed for discussion, not agreed out of session.",Industry does not support. The regulatory burden has not been quantified.
+IND-IDC5,Industry & Trade,IND,Industry,Further work required,0,Delay one turn. The stack stays intact but loses any timeliness bonus.,Industry requests further work on the compliance cost to small business.
+IND-IDC6,Industry & Trade,IND,Industry,Support subject to,1,"+1, but you name one condition: an offset restored, a co-badge, or half the P.",Industry supports subject to a transition period of no less than four years.
+CLI-IDC1,Climate & Energy,CLI,Industry,Note,0,No effect. The proposal proceeds unchanged. You may not be blamed for it later.,The Department notes the proposal and its emissions profile.
+CLI-IDC2,Climate & Energy,CLI,Industry,Note,0,No effect. Draw no attention. Your own submission is next.,The Department notes the proposal has not been modelled.
+CLI-IDC3,Climate & Energy,CLI,Industry,Support,1,+1 to the sponsor's roll. You are co-owned: share any Scandal that hits this measure.,The Department supports. This is consistent with the sectoral pathway.
+CLI-IDC4,Climate & Energy,CLI,Industry,Do not support,-2,"-2 to the sponsor's roll. Measure must be listed for discussion, not agreed out of session.",The Department does not support. This is inconsistent with the legislated target.
+CLI-IDC5,Climate & Energy,CLI,Industry,Further work required,0,Delay one turn. The stack stays intact but loses any timeliness bonus.,The Department requests further work on the abatement estimate.
+CLI-IDC6,Climate & Energy,CLI,Industry,Support subject to,1,"+1, but you name one condition: an offset restored, a co-badge, or half the P.",The Department supports subject to the measure being reported in the annual statement.
+AG-IDC1,Ag & Resources,AGR,Industry,Note,0,No effect. The proposal proceeds unchanged. You may not be blamed for it later.,The Department notes the proposal and its regional impact.
+AG-IDC2,Ag & Resources,AGR,Industry,Note,0,No effect. Draw no attention. Your own submission is next.,The Department notes the proposal and has consulted the state farming bodies.
+AG-IDC3,Ag & Resources,AGR,Industry,Support,1,+1 to the sponsor's roll. You are co-owned: share any Scandal that hits this measure.,The Department supports. Regional communities will welcome this.
+AG-IDC4,Ag & Resources,AGR,Industry,Do not support,-2,"-2 to the sponsor's roll. Measure must be listed for discussion, not agreed out of session.",The Department does not support. The water implications are unresolved.
+AG-IDC5,Ag & Resources,AGR,Industry,Further work required,0,Delay one turn. The stack stays intact but loses any timeliness bonus.,The Department requests further work on the biosecurity risk pathway.
+AG-IDC6,Ag & Resources,AGR,Industry,Support subject to,1,"+1, but you name one condition: an offset restored, a co-badge, or half the P.",The Department supports subject to a regional loading being applied.
+WEL-IDC1,Welfare,WEL,Social,Note,0,No effect. The proposal proceeds unchanged. You may not be blamed for it later.,The Department notes the proposal and its interaction with the payment system.
+WEL-IDC2,Welfare,WEL,Social,Note,0,No effect. Draw no attention. Your own submission is next.,The Department notes the proposal. Systems changes take eighteen months.
+WEL-IDC3,Welfare,WEL,Social,Support,1,+1 to the sponsor's roll. You are co-owned: share any Scandal that hits this measure.,The Department supports. This addresses a known equity gap.
+WEL-IDC4,Welfare,WEL,Social,Do not support,-2,"-2 to the sponsor's roll. Measure must be listed for discussion, not agreed out of session.",The Department does not support. The distributional analysis is missing.
+WEL-IDC5,Welfare,WEL,Social,Further work required,0,Delay one turn. The stack stays intact but loses any timeliness bonus.,The Department requests further work on the interaction with income tests.
+WEL-IDC6,Welfare,WEL,Social,Support subject to,1,"+1, but you name one condition: an offset restored, a co-badge, or half the P.",The Department supports subject to an implementation date of 1 July following.
+EDU-IDC1,Education,EDU,Social,Note,0,No effect. The proposal proceeds unchanged. You may not be blamed for it later.,The Department notes the proposal and its interaction with the funding agreement.
+EDU-IDC2,Education,EDU,Social,Note,0,No effect. Draw no attention. Your own submission is next.,The Department notes the proposal and has not consulted the states.
+EDU-IDC3,Education,EDU,Social,Support,1,+1 to the sponsor's roll. You are co-owned: share any Scandal that hits this measure.,The Department supports. This builds the skills pipeline.
+EDU-IDC4,Education,EDU,Social,Do not support,-2,"-2 to the sponsor's roll. Measure must be listed for discussion, not agreed out of session.",The Department does not support. The states have not agreed and will not.
+EDU-IDC5,Education,EDU,Social,Further work required,0,Delay one turn. The stack stays intact but loses any timeliness bonus.,The Department requests further work on the National Agreement implications.
+EDU-IDC6,Education,EDU,Social,Support subject to,1,"+1, but you name one condition: an offset restored, a co-badge, or half the P.",The Department supports subject to matched state funding being secured.
+HEA-IDC1,Health,HEA,Social,Note,0,No effect. The proposal proceeds unchanged. You may not be blamed for it later.,The Department notes the proposal and its MBS implications.
+HEA-IDC2,Health,HEA,Social,Note,0,No effect. Draw no attention. Your own submission is next.,The Department notes the proposal. The clinical evidence is under review.
+HEA-IDC3,Health,HEA,Social,Support,1,+1 to the sponsor's roll. You are co-owned: share any Scandal that hits this measure.,The Department supports. There is a demonstrated population health benefit.
+HEA-IDC4,Health,HEA,Social,Do not support,-2,"-2 to the sponsor's roll. Measure must be listed for discussion, not agreed out of session.",The Department does not support. This creates an uncapped demand-driven liability.
+HEA-IDC5,Health,HEA,Social,Further work required,0,Delay one turn. The stack stays intact but loses any timeliness bonus.,The Department requests further work on the workforce availability.
+HEA-IDC6,Health,HEA,Social,Support subject to,1,"+1, but you name one condition: an offset restored, a co-badge, or half the P.",The Department supports subject to an evaluation being funded from within the measure.
+COM-IDC1,Communications,COM,Culture,Note,0,No effect. The proposal proceeds unchanged. You may not be blamed for it later.,The Department notes the proposal and its digital delivery requirements.
+COM-IDC2,Communications,COM,Culture,Note,0,No effect. Draw no attention. Your own submission is next.,The Department notes the proposal. The platforms have been consulted informally.
+COM-IDC3,Communications,COM,Culture,Support,1,+1 to the sponsor's roll. You are co-owned: share any Scandal that hits this measure.,The Department supports and offers a communications strategy.
+COM-IDC4,Communications,COM,Culture,Do not support,-2,"-2 to the sponsor's roll. Measure must be listed for discussion, not agreed out of session.",The Department does not support. The privacy implications are significant.
+COM-IDC5,Communications,COM,Culture,Further work required,0,Delay one turn. The stack stays intact but loses any timeliness bonus.,The Department requests further work on the connectivity assumptions.
+COM-IDC6,Communications,COM,Culture,Support subject to,1,"+1, but you name one condition: an offset restored, a co-badge, or half the P.",The Department supports subject to a joint announcement being agreed.
+SPO-IDC1,Sport & Arts,SPO,Culture,Note,0,No effect. The proposal proceeds unchanged. You may not be blamed for it later.,The Department notes the proposal.
+SPO-IDC2,Sport & Arts,SPO,Culture,Note,0,No effect. Draw no attention. Your own submission is next.,The Department notes the proposal and would like to be at the announcement.
+SPO-IDC3,Sport & Arts,SPO,Culture,Support,1,+1 to the sponsor's roll. You are co-owned: share any Scandal that hits this measure.,The Department supports enthusiastically and asks for nothing.
+SPO-IDC4,Sport & Arts,SPO,Culture,Do not support,-2,"-2 to the sponsor's roll. Measure must be listed for discussion, not agreed out of session.",The Department does not support. The grant guidelines could not accommodate this.
+SPO-IDC5,Sport & Arts,SPO,Culture,Further work required,0,Delay one turn. The stack stays intact but loses any timeliness bonus.,The Department requests further work on the eligibility criteria.
+SPO-IDC6,Sport & Arts,SPO,Culture,Support subject to,1,"+1, but you name one condition: an offset restored, a co-badge, or half the P.",The Department supports subject to a regional allocation of not less than half.
+FOR-IDC1,Foreign Affairs,FOR,Culture,Note,0,No effect. The proposal proceeds unchanged. You may not be blamed for it later.,The Department notes the proposal and its implications for our regional partners.
+FOR-IDC2,Foreign Affairs,FOR,Culture,Note,0,No effect. Draw no attention. Your own submission is next.,The Department notes the proposal. Posts have not been consulted.
+FOR-IDC3,Foreign Affairs,FOR,Culture,Support,1,+1 to the sponsor's roll. You are co-owned: share any Scandal that hits this measure.,The Department supports. This will be well received in the region.
+FOR-IDC4,Foreign Affairs,FOR,Culture,Do not support,-2,"-2 to the sponsor's roll. Measure must be listed for discussion, not agreed out of session.",The Department does not support. This will not be well received in the region.
+FOR-IDC5,Foreign Affairs,FOR,Culture,Further work required,0,Delay one turn. The stack stays intact but loses any timeliness bonus.,The Department requests further work on the treaty implications.
+FOR-IDC6,Foreign Affairs,FOR,Culture,Support subject to,1,"+1, but you name one condition: an offset restored, a co-badge, or half the P.",The Department supports subject to the measure being announced offshore.

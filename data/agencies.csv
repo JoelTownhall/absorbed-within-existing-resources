@@ -1,0 +1,13 @@
+agency,agency_code,family,family_pillar
+Military,MIL,Defence,Safer
+Home Affairs,HOM,Defence,Safer
+Intelligence,INT,Defence,Safer
+Industry & Trade,IND,Industry,Richer
+Climate & Energy,CLI,Industry,Richer
+Ag & Resources,AGR,Industry,Richer
+Welfare,WEL,Social,Fairer
+Education,EDU,Social,Fairer
+Health,HEA,Social,Fairer
+Communications,COM,Culture,Prouder
+Sport & Arts,SPO,Culture,Prouder
+Foreign Affairs,FOR,Culture,Prouder

@@ -1,0 +1,13 @@
+agency,agency_code,family,family_pillar,departmental,clout,exposure,legislation_cards,tax_cards,ability,vulnerability
+Military,MIL,Defence,Safer,3,1,none,0,0,"NPPs cost double but never require an offset, and your programs cannot be raided.",Every funded program needs a delivery roll; it fails on 8 or less. A failure returns as a cost-overrun card next year.
+Home Affairs,HOM,Defence,Safer,2,1,low,2,0,"Once a year, declare a submission urgent: skip two clearance rungs and lodge immediately.","Each rung skipped this way places two risk cards, not one."
+Intelligence,INT,Defence,Safer,2,0,none,1,0,Your NPPs are played face down. No coordination comment may be attached to them.,They score half publicly; full value only if the game ends with no disclosure card triggered.
+Industry & Trade,IND,Industry,Richer,3,0,medium,1,2,"Co-fund with a state or a firm: halve the cost band, and halve the offset required.",A co-funded measure needs a second approval gate the following turn before it is funded.
+Climate & Energy,CLI,Industry,Richer,2,0,low,2,1,Your legislated measures score triple rather than double when they pass.,"The Senate track is mandatory for them, and any rival may attach one amendment."
+Ag & Resources,AGR,Industry,Richer,2,2,medium,2,1,"Regional seats: +2 clout at ERC, and you may jump the agenda once a year.",Draw from the drought/flood/biosecurity deck each year; an emergency NPP may displace one of yours.
+Welfare,WEL,Social,Fairer,1,0,high,1,0,Your administered spend is enormous: your funded measures count double toward the P threshold.,"Costs are estimates, not decisions. At each Budget, roll for whether your existing programs cost more than you said."
+Education,EDU,Social,Fairer,2,1,medium,1,0,"A National Agreement card, once secured, applies to every measure you lodge that year.","You cannot lodge at all without one, and the states may refuse it."
+Health,HEA,Social,Fairer,2,2,low,1,0,Highest baseline clout in the game: nobody kills a health measure.,Draw a listing card each year. It consumes administered budget before you act.
+Communications,COM,Culture,Prouder,3,0,high,2,1,Your measures generate one announceable token each when funded.,Infrastructure with a ribbon on it: your measures are the first targeted by a Scandal.
+Sport & Arts,SPO,Culture,Prouder,3,-1,very high,0,0,"Generate two announceable tokens per funded measure, tradeable to any player.","Any of your programs may be raided as an offset with no resistance roll, and you draw from the grants-administration deck."
+Foreign Affairs,FOR,Culture,Prouder,2,0,very high,1,0,"You may spend an announceable token as a +2 on any roll, yours or an ally's.",Default offset donor: any player may take one of your programs as an offset without a resistance roll.
