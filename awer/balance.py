@@ -77,7 +77,7 @@ def main() -> None:
     thin = min(PILLARS, key=lambda p: supply[p])
     print(f"  Lowest pillar supply is {thin} at {floor} positive N across the whole "
           f"deck.\n  A uniform pillar floor cannot exceed about "
-          f"{max(1, floor // 8)} without making a Landslide unreachable.")
+          f"{max(1, floor // 8)} without making The Greatest Government unreachable.")
 
 
 _PASS = {2: 36, 3: 35, 4: 33, 5: 30, 6: 26, 7: 21, 8: 15, 9: 10, 10: 6, 11: 3, 12: 1}

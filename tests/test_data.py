@@ -51,12 +51,12 @@ def test_pillars_are_known():
 def test_game_runs_and_scores():
     for seed in range(25):
         r = Game(Config(seed=seed), ["balanced"] * 4).run()
-        assert r.quadrant in {"Landslide", "Re-elected",
-                              "Vindicated by History", "Wipeout"}
+        assert r.quadrant in {"The Greatest Government", "Populist Winner",
+                              "Vindicated by History", "Headless Chicken"}
         assert len(r.raw_scores) == 4
         assert sum(r.pillars.values()) == r.n_total
-        # a Wipeout has no winner; anything else must name one
-        assert (r.winner == -1) == (r.quadrant == "Wipeout")
+        # every ending names a winner: the top scorer
+        assert r.raw_scores[r.winner] == max(r.raw_scores)
 
 
 def test_three_player_game_runs():
@@ -71,13 +71,13 @@ def test_results_are_reproducible():
     assert a.quadrant == b.quadrant
 
 
-def test_wipeout_scores_nobody():
+def test_headless_chicken_still_has_a_winner():
     for seed in range(200):
         r = Game(Config(seed=seed), ["balanced"] * 4).run()
-        if r.quadrant == "Wipeout":
-            assert all(s == 0 for s in r.final_scores)
+        if r.quadrant == "Headless Chicken":
+            assert r.raw_scores[r.winner] == max(r.raw_scores) > 0
             return
-    raise AssertionError("no Wipeout in 200 games — thresholds may be too soft")
+    raise AssertionError("no Headless Chicken in 200 games — thresholds may be too soft")
 
 
 if __name__ == "__main__":

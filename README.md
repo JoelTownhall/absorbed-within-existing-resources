@@ -48,7 +48,7 @@ balanced policy.
 
 **The published thresholds were about double what the deck can deliver.** A
 two-year game produces mean N of 20 and mean P of 24. The 40/40 pair in the first
-draft of the rules made a Wipeout almost certain. Calibrated values are in
+draft of the rules made a Headless Chicken result almost certain. Calibrated values are in
 RULES.md §7.3; `tune_thresholds` in `sweep.py` regenerates them if you change the
 cards.
 
@@ -72,7 +72,7 @@ most measures deferred a year by legislation, and every tax card claimable by
 whoever holds Treasury. Culture trails for the opposite reason — easy cards worth
 little. Both are fixable in the data without touching the engine.
 
-**A pillar floor above 3 makes a Landslide unreachable.** Positive N supply is
+**A pillar floor above 3 puts The Greatest Government out of reach.** Positive N supply is
 Richer 64, Fairer 62, Safer 49, Prouder 32. Any uniform floor binds on Prouder
 first.
 

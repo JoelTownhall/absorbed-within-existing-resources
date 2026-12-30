@@ -39,11 +39,10 @@ class Config:
     # the rules was about double what the deck can deliver.
     n_threshold: int = 23
     p_threshold: int = 25
-    pillar_floor: int = 0          # minimum per pillar for a Landslide
+    pillar_floor: int = 0          # minimum per pillar for The Greatest Government
     specials_enabled: bool = True
     double_dip: bool = True        # sponsor also takes pillar N when family matches
     crises_enabled: bool = True
-    multipliers: tuple = (1.5, 1.0, 0.5, 0.0)   # landslide, re-elected, vindicated, wipeout
     seed: int | None = None
 
 
@@ -86,9 +85,7 @@ class Result:
     n_total: int
     p_total: int
     quadrant: str
-    multiplier: float
     raw_scores: list[float]
-    final_scores: list[float]
     winner: int
     funded: int
     absorbed: int
@@ -439,26 +436,23 @@ class Game:
         hi_n = n_total >= self.cfg.n_threshold and floor_ok
         hi_p = p_total >= self.cfg.p_threshold
         if hi_n and hi_p:
-            quad, mult = "Landslide", self.cfg.multipliers[0]
+            quad = "The Greatest Government"
         elif hi_p:
-            quad, mult = "Re-elected", self.cfg.multipliers[1]
+            quad = "Populist Winner"
         elif n_total >= self.cfg.n_threshold:
-            quad, mult = "Vindicated by History", self.cfg.multipliers[2]
+            quad = "Vindicated by History"
         else:
-            quad, mult = "Wipeout", self.cfg.multipliers[3]
+            quad = "Headless Chicken"
 
         raw = [pl.sponsor_n + pl.sponsor_p + pl.pillar_points for pl in self.players]
         if quad == "Vindicated by History":
             top = max(range(len(raw)), key=lambda i: self.players[i].sponsor_n)
             raw[top] += 5
-        final = [x * mult for x in raw]
-        # On a Wipeout nobody scores, so there is no winner. Returning an index
-        # here would silently resolve the all-zero tie to seat 0.
-        winner = -1 if mult == 0 else max(range(len(final)), key=lambda i: final[i])
+        winner = max(range(len(raw)), key=lambda i: raw[i])
 
         return Result(
             pillars=pillars, n_total=n_total, p_total=p_total, quadrant=quad,
-            multiplier=mult, raw_scores=raw, final_scores=final, winner=winner,
+            raw_scores=raw, winner=winner,
             funded=len(self.funded), absorbed=self.absorbed_count,
             bills_passed=self.bills_passed, bills_stranded=self.bills_stranded,
             contradictions=contradictions,

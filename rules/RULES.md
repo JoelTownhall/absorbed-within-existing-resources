@@ -167,11 +167,14 @@ Total the four pillar tracks to get **N**, and the P track to get **P**.
 
 | | P below threshold | P at or above |
 |---|---|---|
-| **N at or above** | **Vindicated by History** ×0.5 | **Landslide** ×1.5 |
-| **N below** | **Wipeout** ×0 | **Re-elected** ×1.0 |
+| **N at or above** | **Vindicated by History** | **The Greatest Government** |
+| **N below** | **Headless Chicken** | **Populist Winner** |
 
-In *Vindicated by History* the player with the most sponsored N takes **+5**
-before the multiplier — the martyr prize. In a **Wipeout** nobody scores at all.
+The result names the kind of government you were. It does not change anyone's
+score.
+
+In *Vindicated by History* the player with the most sponsored N takes **+5** —
+the martyr prize.
 
 **Thresholds** (calibrated by simulation, see the repo README):
 
@@ -182,14 +185,14 @@ before the multiplier — the martyr prize. In a **Wipeout** nobody scores at al
 | 3 players, 2 years | **13** | **17** |
 | 3 players, 3 years | **17** | **23** |
 
-An optional **pillar floor** adds a condition to a Landslide: no pillar may
+An optional **pillar floor** adds a condition to The Greatest Government: no pillar may
 finish below the floor. With the current deck the floor cannot exceed **3** —
 Prouder simply does not have the supply. Use 3 for a harder game, 0 for none.
 
 ### 7.4 Winning
 
-Individual score = sponsor points + pillar points, multiplied by the quadrant.
-Highest wins. Nobody wins a Wipeout.
+Individual score = sponsor points + pillar points (plus the martyr prize).
+Highest wins, whichever way the election went.
 
 Then read out the four pillar totals and say how Australia changed. A pillar that
 finished negative should be read out slowly.
@@ -207,7 +210,7 @@ README for the numbers behind each.
    flags, move a legislation flag, or lower two difficulties.
 2. **Culture's N supply is thin** — 32 positive N against Richer's 64. That is
    deliberate (Culture sells announceables, not outcomes), but it caps the pillar
-   floor at 3 and makes a Landslide hard for reasons nobody at the table can see.
+   floor at 3 and makes The Greatest Government hard for reasons nobody at the table can see.
 3. **The double-dip.** A sponsor whose family owns the card's pillar currently
    banks the N twice. Turning that off narrows the spread between first and last
    from 18 points to 13 — flatter, but it pushes play toward cross-family

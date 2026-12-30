@@ -58,7 +58,8 @@ directional.
 
 Two invariants the tests enforce and you should not break:
 
-- a Wipeout has no winner (`Result.winner == -1`); anything else names one
+- every ending names a winner (the top scorer); the election result is flavour
+  and never changes a score
 - `sum(pillars.values()) == n_total`
 
 ## Picking up the backlog

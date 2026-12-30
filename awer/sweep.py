@@ -64,39 +64,39 @@ def report_totals(cfg: Config, games: int) -> None:
 
 def tune_thresholds(cfg: Config, games: int) -> None:
     """Grid over N and P thresholds, looking for a usable spread of endings."""
-    print(f"\n{'='*66}\nTHRESHOLD GRID  (target: Landslide 10-25%, Wipeout 10-25%)\n{'='*66}")
+    print(f"\n{'='*66}\nTHRESHOLD GRID  (target: The Greatest Government 10-25%, Headless Chicken 10-25%)\n{'='*66}")
     res = sample(cfg, games)
     ns = [r.n_total for r in res]
     ps = [r.p_total for r in res]
     n_opts = [int(statistics.quantiles(ns, n=10)[i]) for i in (4, 5, 6, 7)]
     p_opts = [int(statistics.quantiles(ps, n=10)[i]) for i in (4, 5, 6, 7)]
-    print(f"{'N thr':>6} {'P thr':>6} | {'Landslide':>10} {'Re-elected':>11} "
-          f"{'Vindicated':>11} {'Wipeout':>9}")
+    print(f"{'N thr':>6} {'P thr':>6} | {'Greatest Govt':>13} {'Populist Winner':>15} "
+          f"{'Vindicated':>11} {'Headless Chicken':>16}")
     best = None
     for nt, pt in itertools.product(sorted(set(n_opts)), sorted(set(p_opts))):
         q = Counter()
         for r in res:
             hi_n = r.n_total >= nt
             hi_p = r.p_total >= pt
-            q["Landslide" if (hi_n and hi_p) else
-              "Re-elected" if hi_p else
-              "Vindicated by History" if hi_n else "Wipeout"] += 1
+            q["The Greatest Government" if (hi_n and hi_p) else
+              "Populist Winner" if hi_p else
+              "Vindicated by History" if hi_n else "Headless Chicken"] += 1
         tot = len(res)
         pct = {k: 100 * v / tot for k, v in q.items()}
-        land, wipe = pct.get("Landslide", 0), pct.get("Wipeout", 0)
-        reel, vind = pct.get("Re-elected", 0), pct.get("Vindicated by History", 0)
+        land, wipe = pct.get("The Greatest Government", 0), pct.get("Headless Chicken", 0)
+        reel, vind = pct.get("Populist Winner", 0), pct.get("Vindicated by History", 0)
         flag = ""
-        # Wanted: Landslide hard but reachable, Re-elected the natural drift,
-        # Vindicated a real option, Wipeout a genuine threat but not the norm.
+        # Wanted: The Greatest Government hard but reachable, Populist Winner the natural drift,
+        # Vindicated a real option, Headless Chicken a genuine threat but not the norm.
         if 12 <= land <= 28 and wipe <= 48 and vind >= 8 and reel >= 12:
             flag = "  <-- usable"
             score = abs(land - 20) + abs(wipe - 38) + abs(reel - 24) + abs(vind - 14)
             if best is None or score < best[0]:
                 best = (score, nt, pt)
-        print(f"{nt:>6} {pt:>6} | {pct.get('Landslide',0):>9.1f}% "
-              f"{pct.get('Re-elected',0):>10.1f}% "
+        print(f"{nt:>6} {pt:>6} | {pct.get('The Greatest Government',0):>12.1f}% "
+              f"{pct.get('Populist Winner',0):>14.1f}% "
               f"{pct.get('Vindicated by History',0):>10.1f}% "
-              f"{pct.get('Wipeout',0):>8.1f}%{flag}")
+              f"{pct.get('Headless Chicken',0):>15.1f}%{flag}")
     if best:
         print(f"\n  closest to an even spread: N={best[1]}, P={best[2]}")
     else:
@@ -111,21 +111,17 @@ def policy_tournament(cfg: Config, games: int) -> None:
     scores: dict[str, list[float]] = defaultdict(list)
     fams = FAMILIES_4 if cfg.players == 4 else FAMILIES_3
     seed = 0
-    scored_games = 0
     for combo in itertools.product(POLICIES, repeat=cfg.players):
         if len(set(combo)) == 1:
             continue
         for _ in range(max(1, games // 120)):
             r = play(cfg, list(combo), seed)
             seed += 1
-            # Rank on raw score so Wipeouts (nobody scores) still tell us who
-            # played best; ties are shared rather than resolved by seat order.
+            # Ties are shared rather than resolved by seat order.
             top = max(r.raw_scores)
             leaders = [j for j, s in enumerate(r.raw_scores) if s == top]
             for j in leaders:
                 wins[combo[j]] += 1 / len(leaders)
-            if r.winner >= 0:
-                scored_games += 1
             for j, pol in enumerate(combo):
                 plays[pol] += 1
                 scores[pol].append(r.raw_scores[j])
